@@ -1,5 +1,6 @@
 .env
 node_modules
 .env.local
-Chapter_1/frontend/.next/
+Realtime_translator_agent/frontend/.next
 .DS_Store
+Customer_service_agent_with_RAG/voice-backend/query-engine-storage
