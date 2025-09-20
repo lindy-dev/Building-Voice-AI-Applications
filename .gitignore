@@ -2,3 +2,4 @@
 node_modules
 .env.local
 Chapter_1/frontend/.next/
+.DS_Store
