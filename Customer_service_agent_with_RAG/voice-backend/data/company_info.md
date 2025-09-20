@@ -1,0 +1,5 @@
+**Acme Limited** is a premier ecommerce company dedicated to supplying high-quality sprockets and bearings to businesses and individuals across the United States. Founded with a passion for keeping the world in motion, Acme Limited leverages cutting-edge technology and a robust online platform to make sourcing industrial components fast, simple, and reliable.
+
+Guided by our motto, **"We make the world go around,"** Acme Limited ensures that every wheel, gear, and machine runs smoothly—no matter the industry. Our extensive catalog offers everything from standard-sized bearings to custom sprocket solutions, delivered efficiently with our next-generation logistics system.
+
+At Acme Limited, our vision is clear: **to be the best sprocket and bearing seller in the United States.** To achieve this, we continuously invest in superior customer service, expert product knowledge, and hassle-free shopping experiences. Trusted by manufacturers, repair shops, and hobbyists alike, Acme Limited is the go-to destination for anyone who needs reliable parts to keep the world moving.
