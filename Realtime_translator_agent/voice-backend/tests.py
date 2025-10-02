@@ -11,15 +11,6 @@ from main_with_logging import Assistant
 from dotenv import load_dotenv
 load_dotenv(".env")
 
-def _main_llm() -> llm.LLM | llm.RealtimeModel:
-    # use any LLM or realtime model
-    return openai.LLM(model="gpt-4o", parallel_tool_calls=False, temperature=0.45)
-
-
-def _judge_llm() -> llm.LLM:
-    # judge must be a text-based LLM
-    return openai.LLM(model="gpt-4o", parallel_tool_calls=False, temperature=0.45)
-
 
 @pytest.mark.asyncio
 async def test_assistant_greeting() -> None:
